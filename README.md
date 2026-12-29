@@ -4,6 +4,7 @@ in /etc/sysctl.d/99-bbr.conf
 bash <(wget -qO- https://raw.githubusercontent.com/lillinlin/MyLinux/refs/heads/main/bbr.sh)
 ```
 
+---
 
 一键更新
 ```bash
